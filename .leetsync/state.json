@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797793916389,
+  "updatedAt": 1797794216010,
   "devices": {
     "86dfad4e-125e-4a2c-a329-c9ec12134a28": {
-      "lastSeen": 1797793915568
+      "lastSeen": 1797794215572
     }
   },
   "problems": {
@@ -25,7 +25,27 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1797793915568
+      "at": 1797794215572
+    },
+    "11": {
+      "attempts": 1,
+      "bestMemory": "77.1 MB (Beats 13%)",
+      "bestRuntime": "5 ms (Beats 85%)",
+      "date": "2026-12-20",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-20",
+      "folderName": "0011-Container-With-Most-Water",
+      "language": "Java",
+      "number": 11,
+      "slug": "container-with-most-water",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "title": "Container With Most Water",
+      "at": 1797794215572
     }
   },
   "achievements": {
@@ -34,11 +54,12 @@
   },
   "sheets": {},
   "days": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "bests": {
-    "longestStreak": 1,
-    "pushes": 2
+    "longestStreak": 2,
+    "pushes": 3
   },
   "identity": {
     "installId": "ad892564-9620-4a93-89fa-3b33c731c209",
