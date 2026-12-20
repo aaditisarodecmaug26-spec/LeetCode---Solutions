@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1797787615976,
+  "updatedAt": 1797787916128,
   "devices": {
     "86dfad4e-125e-4a2c-a329-c9ec12134a28": {
-      "lastSeen": 1797787615533
+      "lastSeen": 1797787915518
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1797787615533
+      "at": 1797787915518
     }
   },
   "achievements": {
