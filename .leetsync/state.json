@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798480662784,
+  "updatedAt": 1798480919741,
   "devices": {
     "86dfad4e-125e-4a2c-a329-c9ec12134a28": {
-      "lastSeen": 1798480662323
+      "lastSeen": 1798480919240
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1798480662323
+      "at": 1798480919240
     },
     "11": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "Greedy"
       ],
       "title": "Container With Most Water",
-      "at": 1798480662323
+      "at": 1798480919240
     },
     "42": {
       "attempts": 1,
@@ -67,7 +67,27 @@
         "Monotonic Stack"
       ],
       "title": "Trapping Rain Water",
-      "at": 1798480662323
+      "at": 1798480919240
+    },
+    "53": {
+      "attempts": 1,
+      "bestMemory": "76.4 MB (Beats 88%)",
+      "bestRuntime": "1 ms (Beats 100%)",
+      "date": "2026-12-28",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2026-12-28",
+      "folderName": "0053-Maximum-Subarray",
+      "language": "Java",
+      "number": 53,
+      "slug": "maximum-subarray",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "title": "Maximum Subarray",
+      "at": 1798480919240
     },
     "206": {
       "attempts": 1,
@@ -86,7 +106,7 @@
         "Recursion"
       ],
       "title": "Reverse Linked List",
-      "at": 1798480662323
+      "at": 1798480919240
     },
     "217": {
       "attempts": 1,
@@ -106,7 +126,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1798480662323
+      "at": 1798480919240
     }
   },
   "achievements": {
@@ -118,11 +138,12 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-24",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
   "bests": {
     "longestStreak": 2,
-    "pushes": 6
+    "pushes": 7
   },
   "identity": {
     "installId": "ad892564-9620-4a93-89fa-3b33c731c209",
