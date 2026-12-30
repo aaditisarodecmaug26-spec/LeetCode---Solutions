@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798635364309,
+  "updatedAt": 1798635419743,
   "devices": {
     "86dfad4e-125e-4a2c-a329-c9ec12134a28": {
-      "lastSeen": 1798635363750
+      "lastSeen": 1798635419284
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1798635363750
+      "at": 1798635419284
     },
     "11": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "Greedy"
       ],
       "title": "Container With Most Water",
-      "at": 1798635363750
+      "at": 1798635419284
     },
     "42": {
       "attempts": 1,
@@ -67,7 +67,7 @@
         "Monotonic Stack"
       ],
       "title": "Trapping Rain Water",
-      "at": 1798635363750
+      "at": 1798635419284
     },
     "53": {
       "attempts": 1,
@@ -87,7 +87,28 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798635363750
+      "at": 1798635419284
+    },
+    "141": {
+      "attempts": 1,
+      "bestMemory": "46.4 MB (Beats 17%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2026-12-30",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-30",
+      "folderName": "0141-Linked-List-Cycle",
+      "language": "Java",
+      "number": 141,
+      "slug": "linked-list-cycle",
+      "solutionCount": 1,
+      "tags": [
+        "Hash Table",
+        "Linked List",
+        "Two Pointers",
+        "Floyd's Cycle Finding Algorithm"
+      ],
+      "title": "Linked List Cycle",
+      "at": 1798635419284
     },
     "206": {
       "attempts": 1,
@@ -106,7 +127,7 @@
         "Recursion"
       ],
       "title": "Reverse Linked List",
-      "at": 1798635363750
+      "at": 1798635419284
     },
     "217": {
       "attempts": 1,
@@ -126,7 +147,7 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1798635363750
+      "at": 1798635419284
     },
     "242": {
       "attempts": 1,
@@ -146,7 +167,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1798635363750
+      "at": 1798635419284
     }
   },
   "achievements": {
@@ -161,11 +182,12 @@
     "2026-12-24",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
   "bests": {
-    "longestStreak": 3,
-    "pushes": 8
+    "longestStreak": 4,
+    "pushes": 9
   },
   "identity": {
     "installId": "ad892564-9620-4a93-89fa-3b33c731c209",
