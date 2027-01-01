@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798823665238,
+  "updatedAt": 1798823819796,
   "devices": {
     "86dfad4e-125e-4a2c-a329-c9ec12134a28": {
-      "lastSeen": 1798823664746
+      "lastSeen": 1798823819275
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Sliding Window"
       ],
       "title": "Longest Substring Without Repeating Characters",
-      "at": 1798823664746
+      "at": 1798823819275
     },
     "11": {
       "attempts": 1,
@@ -45,7 +45,7 @@
         "Greedy"
       ],
       "title": "Container With Most Water",
-      "at": 1798823664746
+      "at": 1798823819275
     },
     "42": {
       "attempts": 1,
@@ -67,7 +67,7 @@
         "Monotonic Stack"
       ],
       "title": "Trapping Rain Water",
-      "at": 1798823664746
+      "at": 1798823819275
     },
     "53": {
       "attempts": 1,
@@ -87,7 +87,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798823664746
+      "at": 1798823819275
     },
     "141": {
       "attempts": 1,
@@ -108,7 +108,7 @@
         "Floyd's Cycle Finding Algorithm"
       ],
       "title": "Linked List Cycle",
-      "at": 1798823664746
+      "at": 1798823819275
     },
     "206": {
       "attempts": 1,
@@ -127,7 +127,7 @@
         "Recursion"
       ],
       "title": "Reverse Linked List",
-      "at": 1798823664746
+      "at": 1798823819275
     },
     "217": {
       "attempts": 1,
@@ -147,7 +147,28 @@
         "Sorting"
       ],
       "title": "Contains Duplicate",
-      "at": 1798823664746
+      "at": 1798823819275
+    },
+    "226": {
+      "attempts": 1,
+      "bestMemory": "42.3 MB (Beats 58%)",
+      "bestRuntime": "0 ms (Beats 100%)",
+      "date": "2027-01-01",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0226-Invert-Binary-Tree",
+      "language": "Java",
+      "number": 226,
+      "slug": "invert-binary-tree",
+      "solutionCount": 1,
+      "tags": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "title": "Invert Binary Tree",
+      "at": 1798823819275
     },
     "242": {
       "attempts": 1,
@@ -167,7 +188,7 @@
         "Sorting"
       ],
       "title": "Valid Anagram",
-      "at": 1798823664746
+      "at": 1798823819275
     }
   },
   "achievements": {
@@ -183,11 +204,12 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2027-01-01"
   ],
   "bests": {
     "longestStreak": 4,
-    "pushes": 9
+    "pushes": 10
   },
   "identity": {
     "installId": "ad892564-9620-4a93-89fa-3b33c731c209",
